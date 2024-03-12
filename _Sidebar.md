@@ -6,15 +6,15 @@
   - [Exploit Vulnerability](https://github.com/mysurvive/pf2e-thaum-vuln/wiki/Exploit-Vulnerability)
   - Exploit Vulnerability Tracker
   - Feats
-    - Breached Defenses
-    - Esoteric Warden
-    - Sympathetic Vulnerabilities
-    - Share Weakness
-    - Cursed Effigy
-    - Shared Warding
-    - Twin Weakness
-    - Ubiquitous Weakness
-    - Root to Life
+    - [Breached Defenses](https://github.com/mysurvive/pf2e-thaum-vuln/wiki/Breached-Defenses)
+    - [Esoteric Warden](https://github.com/mysurvive/pf2e-thaum-vuln/wiki/Esoteric-Warden)
+    - [Sympathetic Vulnerabilities](https://github.com/mysurvive/pf2e-thaum-vuln/wiki/Sympathetic-Vulnerabilities)
+    - [Share Weakness](https://github.com/mysurvive/pf2e-thaum-vuln/wiki/Share-Weakness)
+    - [Cursed Effigy](https://github.com/mysurvive/pf2e-thaum-vuln/wiki/Cursed-Effigy)
+    - [Shared Warding](https://github.com/mysurvive/pf2e-thaum-vuln/wiki/Shared-Warding)
+    - [Twin Weakness](https://github.com/mysurvive/pf2e-thaum-vuln/wiki/Twin-Weakness)
+    - [Ubiquitous Weakness](https://github.com/mysurvive/pf2e-thaum-vuln/wiki/Ubiquitous-Weakness)
+    - [Root to Life](https://github.com/mysurvive/pf2e-thaum-vuln/wiki/Root-to-Life)
   - Implements
     - Amulet
     - Tome
