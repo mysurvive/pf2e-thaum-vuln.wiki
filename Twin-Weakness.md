@@ -1,0 +1,1 @@
+Click the action in your actions tab on your character sheet, then click the button in the chat card. You will be prompted for the weapon you wish to attack with and your current map. On any roll but a critical failure, a damage roll will be put in the chat based on your current Exploit Vulnerability value.
