@@ -19,3 +19,5 @@
     - Amulet
     - Tome
     - Lantern
+    - Regalia
+    - Weapon
