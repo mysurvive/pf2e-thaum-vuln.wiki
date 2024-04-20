@@ -4,7 +4,7 @@
 * [Using the Module](https://github.com/mysurvive/pf2e-thaum-vuln/wiki/Using-the-Module)
   - [Managing Implements](https://github.com/mysurvive/pf2e-thaum-vuln/wiki/Managing-Implements)
   - [Exploit Vulnerability](https://github.com/mysurvive/pf2e-thaum-vuln/wiki/Exploit-Vulnerability)
-  - Exploit Vulnerability Tracker
+  - [Exploit Vulnerability Tracker](https://github.com/mysurvive/pf2e-thaum-vuln/wiki/Exploit-Vulnerability-Tracker)
   - Feats
     - [Breached Defenses](https://github.com/mysurvive/pf2e-thaum-vuln/wiki/Breached-Defenses)
     - [Esoteric Warden](https://github.com/mysurvive/pf2e-thaum-vuln/wiki/Esoteric-Warden)
