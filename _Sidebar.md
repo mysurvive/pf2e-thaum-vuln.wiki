@@ -19,5 +19,5 @@
     - Amulet
     - Tome
     - Lantern
-    - Regalia
+    - [Regalia](https://github.com/mysurvive/pf2e-thaum-vuln/wiki/Regalia)
     - Weapon
