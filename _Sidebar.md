@@ -6,6 +6,7 @@
   - [Exploit Vulnerability](https://github.com/mysurvive/pf2e-thaum-vuln/wiki/Exploit-Vulnerability)
   - [Exploit Vulnerability Tracker](https://github.com/mysurvive/pf2e-thaum-vuln/wiki/Exploit-Vulnerability-Tracker)
   - [Intensify Vulnerability](https://github.com/mysurvive/pf2e-thaum-vuln/wiki/Intensify-Vulnerability)
+  - Recall Knowledge (Esoteric Lore)
   - Feats
     - [Breached Defenses](https://github.com/mysurvive/pf2e-thaum-vuln/wiki/Breached-Defenses)
     - [Esoteric Warden](https://github.com/mysurvive/pf2e-thaum-vuln/wiki/Esoteric-Warden)
