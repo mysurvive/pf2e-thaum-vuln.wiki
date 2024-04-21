@@ -2,6 +2,8 @@
 
 In order to use the Follow The Expert automation, you must use the Follow The Expert macro from [PF2e Workbench's](https://github.com/xdy/xdy-pf2e-workbench) Basic Actions Macro, contingent on an accepted Pull Request (not yet accepted at the time of this writing).
 
+If your Regalia Aura isn't working, make sure to [follow the aura checklist on the PF2e Discord server](https://discord.com/channels/880968862240239708/880969253765935174/1200155210258063390).
+
 # Initiate Benefit
 - Circumstance bonus to Deception, Diplomacy, and Intimidation checks are automated by the rules granted to your managed implement.
 - Follow The Expert bonus is automated by having the "follower" target the Thaumaturge and using PF2e Workbench's Follow The Expert macro from Basic Actions Macros (BAM).
