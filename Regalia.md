@@ -6,6 +6,7 @@ In order to use the Follow The Expert automation, you must use the Follow The Ex
 - Circumstance bonus to Deception, Diplomacy, and Intimidation checks are automated by the rules granted to your managed implement.
 - Follow The Expert bonus is automated by having the "follower" target the Thaumaturge and using PF2e Workbench's Follow The Expert macro from Basic Actions Macros (BAM).
 - The bonus to saving throws against fear is automated by the rules granted to your managed implement.
+- At the end of the Thaumaturge's turn, a whisper will be sent to all players in the regalia aura with the frightened condition, reminding them to reduce their frightened condition by 1.
 
 # Adept Benefit
 - Circumstance bonus to Deception, Diplomacy, and Intimidation checks are automated by the rules granted to your managed implement.
