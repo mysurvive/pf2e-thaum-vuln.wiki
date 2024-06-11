@@ -20,7 +20,7 @@
   - Implements
     - [Amulet](https://github.com/mysurvive/pf2e-thaum-vuln/wiki/Amulet)
     - [Chalice](https://github.com/mysurvive/pf2e-thaum-vuln/wiki/Chalice)
-    - [Tome](https://github.com/mysurvive/pf2e-thaum-vuln/wiki/Tome)
     - [Lantern](https://github.com/mysurvive/pf2e-thaum-vuln/wiki/Lantern)
     - [Regalia](https://github.com/mysurvive/pf2e-thaum-vuln/wiki/Regalia)
+    - [Tome](https://github.com/mysurvive/pf2e-thaum-vuln/wiki/Tome)
     - [Weapon](https://github.com/mysurvive/pf2e-thaum-vuln/wiki/Weapon)
