@@ -19,6 +19,7 @@
     - [Root to Life](https://github.com/mysurvive/pf2e-thaum-vuln/wiki/Root-to-Life)
   - Implements
     - [Amulet](https://github.com/mysurvive/pf2e-thaum-vuln/wiki/Amulet)
+    - Chalice
     - Tome
     - Lantern
     - [Regalia](https://github.com/mysurvive/pf2e-thaum-vuln/wiki/Regalia)
