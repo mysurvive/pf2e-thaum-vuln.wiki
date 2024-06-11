@@ -18,7 +18,7 @@
     - [Ubiquitous Weakness](https://github.com/mysurvive/pf2e-thaum-vuln/wiki/Ubiquitous-Weakness)
     - [Root to Life](https://github.com/mysurvive/pf2e-thaum-vuln/wiki/Root-to-Life)
   - Implements
-    - Amulet
+    - [Amulet](https://github.com/mysurvive/pf2e-thaum-vuln/wiki/Amulet)
     - Tome
     - Lantern
     - [Regalia](https://github.com/mysurvive/pf2e-thaum-vuln/wiki/Regalia)
