@@ -1,5 +1,7 @@
 [Archives of Nethys Link](https://2e.aonprd.com/Implements.aspx?ID=1)
 
+**To use Amulet's Abeyance, make sure the setting "Reaction Checker Handles Amulet" is turned off.**
+
 # Initiate Benefit
 - The Amulet's Abeyance reaction is added to the damage roll chat card after damage is rolled and all conditions are met (target of your exploit vulnerability attacks, holding your amulet implement, you or an ally within 15 feet is the target of the attack)<br>
 ![image](https://github.com/mysurvive/pf2e-thaum-vuln/assets/16602055/188ed956-517d-4933-a21e-b5988c508127)
