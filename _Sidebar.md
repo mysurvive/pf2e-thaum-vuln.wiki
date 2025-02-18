@@ -17,7 +17,7 @@
     - [Twin Weakness](https://github.com/mysurvive/pf2e-thaum-vuln/wiki/Twin-Weakness)
     - [Ubiquitous Weakness](https://github.com/mysurvive/pf2e-thaum-vuln/wiki/Ubiquitous-Weakness)
     - [Root to Life](https://github.com/mysurvive/pf2e-thaum-vuln/wiki/Root-to-Life)
-    - [Thaumaturge Dedication]()
+    - [Thaumaturge Dedication](https://github.com/mysurvive/pf2e-thaum-vuln/wiki/Thaumaturge-Dedication)
   - Implements
     - [Amulet](https://github.com/mysurvive/pf2e-thaum-vuln/wiki/Amulet)
     - [Chalice](https://github.com/mysurvive/pf2e-thaum-vuln/wiki/Chalice)
