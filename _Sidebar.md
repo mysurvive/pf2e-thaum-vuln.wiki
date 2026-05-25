@@ -23,5 +23,6 @@
     - [Chalice](https://github.com/mysurvive/pf2e-thaum-vuln/wiki/Chalice)
     - [Lantern](https://github.com/mysurvive/pf2e-thaum-vuln/wiki/Lantern)
     - [Regalia](https://github.com/mysurvive/pf2e-thaum-vuln/wiki/Regalia)
+    - [Shield](https://github.com/mysurvive/pf2e-thaum-vuln/wiki/Shield)
     - [Tome](https://github.com/mysurvive/pf2e-thaum-vuln/wiki/Tome)
     - [Weapon](https://github.com/mysurvive/pf2e-thaum-vuln/wiki/Weapon)
